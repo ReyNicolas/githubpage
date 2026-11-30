@@ -6,6 +6,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rey Nicolás Esteban | Unity Game Developer Portfolio</title>
     <link rel="stylesheet" href="styles.css">
+    <style>
+        .secondary-section {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .secondary-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .secondary-toggle-btn {
+            cursor: pointer;
+            padding: 0.55rem 1rem;
+            border-radius: 6px;
+            border: 1px solid currentColor;
+            background: transparent;
+            color: inherit;
+            font-weight: 600;
+        }
+
+        .secondary-projects.is-collapsed {
+            display: none;
+        }
+    </style>
 </head>
 
 <body>
@@ -14,488 +44,498 @@
     <header class="hero-container">
         <div class="hero-content">
             <h1>Rey Nicolás Esteban</h1>
-            <h2>Unity Game Developer</h2>
-            <p class="hero-tagline">Specialized in Technical Architecture, Data-Driven Design, and Decoupled Systems.</p>
-            
+            <h2>Unity Game Programmer</h2>
+            <p class="hero-tagline">C# gameplay systems, data-driven architecture, and clean code for Unity projects.</p>
+
             <div class="image-container">
                 <img src="images/AboutMe.png" alt="About Me" width="400">
             </div>
-            
-            <h3>About Me</h3>     
+
+            <h3>About Me</h3>
             <p class="about-text">
-                I am a <b>Game Programmer</b> specialized in technical architecture, data-driven design, and decoupled systems. I thrive on solving the intricate challenges behind <b>multiplayer mechanics</b>, advanced AI behaviors, and physics-based interactions. My focus is on turning complex design documents into clean, event-driven C# code, prioritizing scalable structures that allow game prototypes to grow seamlessly into polished products.
+                I am a <b>Unity Game Programmer</b> focused on gameplay systems, data-driven design, and clear, decoupled C# code. I enjoy turning game design specs into working mechanics—state machines, abilities, AI, and physics interactions—while keeping projects organized and easy to maintain as they grow.
             </p>
 
-            <h3>Contact & Links</h3>
+            <h3>Contact &amp; Links</h3>
             <div class="contact-links">
                 <p>Email: <a href="mailto:rey.nicolas.92@gmail.com">rey.nicolas.92@gmail.com</a></p>
                 <p>LinkedIn: <a href="https://www.linkedin.com/in/reynicolasesteban" target="_blank">linkedin.com/in/reynicolasesteban</a></p>
-                <p>Github: <a href="https://github.com/ReyNicolas" target="_blank">github.com/ReyNicolas</a></p>
+                <p>GitHub: <a href="https://github.com/ReyNicolas" target="_blank">github.com/ReyNicolas</a></p>
                 <p>Itch.io: <a href="https://reyndev.itch.io" target="_blank">reyndev.itch.io</a></p>
             </div>
         </div>
     </header>
 
-    <!-- CONTROL DE FILTROS DINÁMICOS -->
+    <!-- DYNAMIC FILTERS -->
     <section class="filter-section">
         <h2>Projects Showcase</h2>
-        <p class="filter-instructions">Filter projects by technical focus area:</p>
+        <p class="filter-instructions">Filter projects by focus area:</p>
         <div class="filter-buttons">
             <button class="filter-btn active" data-filter="all">All Projects</button>
-            <button class="filter-btn" data-filter="architecture">Advanced Systems &amp; Architecture</button>
-            <button class="filter-btn" data-filter="network-multiplayer">Network Multiplayer</button>
-            <button class="filter-btn" data-filter="local-multiplayer">Local Multiplayer</button>
+            <button class="filter-btn" data-filter="architecture">Systems &amp; Architecture</button>
             <button class="filter-btn" data-filter="commercial">Commercial</button>
+            <button class="filter-btn" data-filter="local-multiplayer">Local Multiplayer</button>
+            <button class="filter-btn" data-filter="network-multiplayer">Network Multiplayer</button>
         </div>
     </section>
 
-<!-- GRILLA / FLUJO DE PROYECTOS -->
+    <!-- PROJECTS SHOWCASE -->
     <main class="projects-container">
-        
-         <!-- Gacha Marbles -->
-        <article class="project-card" data-tags="architecture commercial">
-            <div class="title-container">
-                <span class="project-badge badge-featured">Award Selection</span>
-                <span class="project-badge badge-commercial">Commercial Vertical Slice</span>
-                <span class="project-badge badge-architecture">Architecture</span>
-                <span class="project-badge badge-role">Game Designer & Lead Programmer</span>
-                <h3>Gacha Marbles</h3>
-                <p class="project-meta">Dino Squire | MPVP 2025 (ADVA) Mentorship Selection</p>
-                 <img src="images/marbles1.gif" alt="Gacha Marbles title" width="400">
-                <p>Itch.io link: <a href="https://dinosquire.itch.io/gacha-marbles" target="_blank">View on Itch.io</a></p>            
-            </div>
-            <div class="image-container">
-                <img src="images/gachamarbles1.png" alt="Gacha Marbles 1" width="400">
-                <img src="images/gachamarbles2.png" alt="Gacha Marbles 2" width="400">
-                 <img src="images/marbles3.gif" alt="Gacha Marbles 2" width="400">
-                <img src="images/marbles4.gif" alt="Gacha Marbles 3" width="400">
-            </div>
-            <div class="description-container">
-                <p>Casual 2D battle and collection ecosystem designed with modular systems for agile content expansion.</p>
-                <h4>Key Technical Contributions:</h4>
-                <ul>
-                 <li><strong>Technical Leadership:</strong> Led a team of 3 programmers, defining the core codebase structures, coding standards, and architectural guidelines to enable parallel feature development.</li>
-                    <li>Architected the core battle event resolution and state management.</li>
-                    <li>Architected a <b>data-driven</b> modular ability workflow using <b>ScriptableObjects</b> and <b>SerializeReference</b>, enabling the programming and design team to easily author dynamic marble behaviors.</li>
-                    <li>Integrated a <b>Dual Grid Tile System</b> to streamline and accelerate 2D level design and environment creation.</li>
-                    <li>Polished game feel, juice, and UI transitions by scripting tweens and feedback triggers using <b>DOTween</b> and <b>Feel</b>.</li>
-                    <li>Implemented a <b>Data Persistence</b></li>
-                    <li>Developed a <b>Tooltip System</b> featuring dynamic keyword detection on hover for enhanced player onboarding.</li>             
-                    <li>Fully implemented the responsive user interface and integrated multi-language support via <b>Unity Localization</b>.</li>
-                </ul>
-            </div>
-        </article>
 
+        <!-- FEATURED & CORE PROJECTS -->
+        <section id="featured-projects" class="featured-section">
 
-        <!-- Arcane Ascent -->
-        <article class="project-card" data-tags="commercial architecture">
-            <div class="title-container">
-                <span class="project-badge badge-commercial">Commercial MVP</span>
-                <span class="project-badge badge-architecture">Architecture</span>
-                <span class="project-badge badge-role">Sole Programmer</span>
-                <h3>Arcane Ascent Roguelike Deckbuilder</h3>
-                <p class="project-meta">Word Games (Contractor, 2024) | C# Unity</p>
-                <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205630/header_spanish.jpg?t=1726622432" alt="Arcane Ascent Header" height="300">
-                <p>Steam link: <a href="https://store.steampowered.com/app/3205630/Arcane_Ascent" target="_blank">View on Steam</a></p>                
-            </div>
-            <div class="image-container">
-                <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205630/extras/eventos-2__1_.gif?t=1726622432" alt="Gameplay GIF 1" width="400">
-                <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205630/extras/aTAQUES_1___1_.gif?t=1726622432" alt="Gameplay GIF 2" width="400">
-            </div>
-            <div class="video-container">
-                <video controls>
-                    <source src="https://video.akamai.steamstatic.com/store_trailers/257053082/movie480_vp9.webm?t=1726622427" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-            </div>
-            <div class="description-container">
-                <p>Architected and developed a full Minimum Viable Product (MVP) deck-building framework inspired by "Slay the Spire".</p>
-                <h4>Key Technical Contributions:</h4>
-                <ul>
-                    <li>Architected and implemented a data-driven card combat and item system utilizing <b>ScriptableObjects</b>.</li>
-                    <li>Programmed and structured the core gameplay logic for 90+ unique cards, relic behaviors, and turn-based status effects.</li>
-                    <li>Developed dynamic systems for procedurally-influenced tower progression, including merchant rooms, event logic, and enemy encounter selection algorithms.</li>
-                    <li>Built and fully integrated the game's UI/UX flow decoupled from core gameplay logic.</li>
-                    <li>Implemented multi-language support leveraging <b>Unity Localization</b>.</li>
-                </ul>
-            </div>
-        </article>    
-
-                       <!-- Tactic RPG game -->
-        <article class="project-card" data-tags="architecture">
-            <div class="title-container">
-                <span class="project-badge badge-architecture">Architecture</span>                
-                <span class="project-badge badge-role">Sole Programmer</span>
-                <h3>Turn-Based Tactical RPG Prototype</h3>
-                <p class="project-meta">Dino Squire (2024)</p>
-            </div>
-            <div class="image-container">
-                <img src="images/rpg1.png" alt="Tactical RPG 1" width="400">
-                <img src="images/rpg2.png" alt="Tactical RPG 2" width="400">
-                <img src="images/rpg3.png" alt="Tactical RPG 3" width="400">
-            </div>
-            <div class="description-container">
-                <p>A 2D Turn-based tactical roguelike.</p>
-                <h4>Key Technical Contributions:</h4>
-               <ul>
-                    <li>Architected a complete turn-based combat loop, including a <b>deterministic battle event resolver</b> and central game state management.</li>
-                    <li>Designed a <b>data-driven architecture</b> using <b>ScriptableObjects</b> and <b>SerializeReference</b> to drive characters, weapons, status effects, and modular abilities.</li>
-                    <li>Engineered an extensible <b>Ability & Targeting System</b> supporting active, reactive, and passive behaviors with custom AoE zones and <b>Line of Sight (LoS) validation algorithms</b>.</li>
-                    <li>Developed a <b>grid navigation & pathfinding system</b> supporting partial movement paths, dynamic cost evaluation, and obstacle detection.</li>
-                    <li>Built a <b>node-based event map generation pipeline</b> inspired by <i>Slay the Spire</i>, featuring dynamic event nodes tailored to active party composition.</li>
-                    <li>Implemented a deep <b>RPG meta-progression system</b>, handling dynamic character leveling, weapon selection constraints, and <b>sequential class/job rank advancements</b>.</li>
-                </ul>
-            </div>
-        </article> 
-
-        <!-- The Mushroom Legacy -->
-        <article class="project-card" data-tags="architecture">
-            <div class="title-container">
-                <span class="project-badge badge-architecture">Architecture</span>
-                <span class="project-badge badge-role">Sole Programmer</span>
-                <h3>The Mushroom Legacy</h3>
-                <p class="project-meta">The Mushroom Legacy (2025-2026)</p>
-                <p>Itch.io link: <a href="https://aysunza.itch.io/the-mushroom-legacy" target="_blank">View on Itch.io</a></p>  
-            </div>
-            <div class="image-container">
-                <img src="images/mush.png" alt="Mushroom Legacy 1" width="400">
-                <img src="images/mush-1.gif" alt="Mushroom Legacy Mechanics 1" width="400">
-                <img src="images/mush-2.gif" alt="Mushroom Legacy Mechanics 2" width="400">
-            </div>
-            <div class="description-container">
-                <p>Collaborative Unity project where I was the sole Unity Dev from the beginning until March 2026.
-                    The project started from a basic controller (MoreMountains, only running) and was scaled into a complete ecosystem of interconnected systems: stamina-based player abilities, inventory, liquids, dungeon generation, and enemy AI.</p>
-                <h4>Key Technical Contributions:</h4>
-                <ul>
-                    <li><b>Procedural Generation & Environment:</b> Engineered a room-based dungeon generator connecting procedural and templated layouts, integrated with spatial safe-zone validation and abyss fall-checking algorithms.</li>
-                    <li><b>Dual-Grid Liquid & Surface System:</b> Developed a dual-grid fluid simulation supporting directional flow, wall/abyss interactions, entity liquid detection, and custom particle feedback.</li>
-                    <li><b>Player Controller, Interactions & Status:</b> Programmed stamina-driven locomotion, an object-carrying/aim-throw mechanic, and a decoupled status effect system applicable across all entities.</li>
-                    <li><b>Modular Inventory & Dynamic Bodies:</b> Built a scalable inventory and equipment framework integrated with interactive props (chests, hazards) and modular corpse controllers for dynamic entity destruction.</li>
-                    <li><b>Enemy AI:</b> Implemented FSM-driven enemy pathfinding (patrol, chase, attack) and specialized slime AI capable of cell division on death, item absorption, and liquid avoidance.</li>
-                    <li><b>Game Feel & Polish:</b> Enhanced gameplay responsiveness and visual feedback by scripting dynamic juice triggers using <b>DOTween</b> and <b>Feel</b>.</li>
-                </ul>
-            </div>
-        </article>
-
-    
-        
-         <!-- 15. Topic twister -->
-        <article class="project-card" data-tags="architecture">
-            <div class="title-container">
-                <span class="project-badge badge-architecture">Backend Integration</span>
-                <span class="project-badge badge-role">Course Project</span>
-                <h3>Topic Twister</h3>
-                <p class="project-meta">Quark Academy Capstone Project | Full-Stack Integration (2023)</p>
-                <p class="repo-links">Repositories: 
-                    <a href="https://github.com/ReyNicolas/TopicTwisterUnityProject" target="_blank">Unity Client</a> | 
-                    <a href="https://github.com/ReyNicolas/TopicTwisterMainAPI" target="_blank">Main .NET API</a> | 
-                    <a href="https://github.com/ReyNicolas/TopicTwisterKotlinKtor" target="_blank">Kotlin API</a>
-                </p>            
-            </div>
-            <div class="image-container">
-                <img src="images/topic.png" alt="Topic Twister 1" width="400">
-                <img src="images/topic1.png" alt="Topic Twister 2" width="400">
-                <img src="images/topic2.png" alt="Topic Twister 3" width="400">
-            </div>
-            <div class="description-container">
-                <p>A trivia system designed completely under <b>Clean Architecture</b> rules, utilizing test-driven development to handle web microservice requests inside Unity.</p>
-                <h4>Methodologies &amp; Tools Stack:</h4>
-                <ul>
-                    <li><b>Architecture:</b> Clean Architecture, Microservices, Test-Driven Development (TDD), Pair Programming.</li>
-                    <li><b>Backend Ecosystem:</b> Kotlin, Ktor, .NET Main API, Firebase Firestore.</li>
-                    <li><b>Testing Layer:</b> JUnit, Mockito for strict isolated business logic validation.</li>
-                </ul> 
-            </div>
-        </article>
-
-        <!-- Space Pearls -->
-        <article class="project-card" data-tags="local-multiplayer">
-            <div class="title-container">
-                <span class="project-badge badge-local-multiplayer">Local Multiplayer</span>
-                <span class="project-badge badge-role">Game Designer & Sole Programmer</span>
-                <h3>Space Pearls</h3>
-                <p class="project-meta">Dino Squire (2024)</p>                
-                <img src="images/SpacePearls.png" alt="Space Pearls Main" height="300">  
-                <p>Itch.io link: <a href="https://dinosquire.itch.io/space-pearls" target="_blank">View on Itch.io</a></p>
-            </div>
-            <div class="image-container">         
-                <img src="images/space1.png" alt="Space Pearls Gameplay 1" width="400">
-                <img src="images/space2.png" alt="Space Pearls Gameplay 2" width="400">
-            </div>
-            <div class="description-container">
-                <p>A fast-paced 2D topdown competitive local multiplayer architecture driven fully by reactive patterns.</p>
-                <h4>Key Technical Contributions:</h4>
-                <ul>
-                    <li>Architected a decoupled, event-driven gameplay loop and global state management using <b>UniRx</b> for reactive data binding across mechanics and UI.</li>
-                    <li>Configured the <b>Unity New Input System</b> to support local 4-player split-input with seamless keyboard and gamepad dynamic mapping.</li>
-                    <li>Designed a <b>data-driven architecture</b> via <b>ScriptableObjects</b> to manage modular powers, arena hazards, and game flow events.</li>
-                    <li>Developed enemy AI behaviors leveraging <b>2D NavMesh</b>.</li>
-                </ul>
-            </div>
-        </article>
-
-        <!-- Witch and bats -->
-        <article class="project-card" data-tags="commercial">
-            <div class="title-container">
-                <span class="project-badge badge-commercial">Mobile Release</span>
-                <span class="project-badge badge-commercial">PC Release</span>
-                <h3>Witch and bats</h3>
-                <p class="project-meta">Dino Squire (2024)</p>
-                <img src="https://img.itch.zone/aW1nLzE1MzA0MjM0LmpwZWc=/original/lQ09QH.jpeg" alt="Witch and bats Art" height="300">
-                <p>Links: <a href="https://dinosquire.itch.io/witch-and-bats" target="_blank">Itch.io</a> | <a href="https://play.google.com/store/apps/details?id=com.DinoDigital.Witchandbats" target="_blank">Google Play</a></p>
-            </div>
-            <div class="image-container"> 
-                <img src="https://img.itch.zone/aW1hZ2UvMjU3MTIzMS8xNTMzODU3Mi5naWY=/original/ZoLy16.gif" alt="Gameplay GIF" width="400">
-                <img src="https://img.itch.zone/aW1hZ2UvMjU3MTIzMS8xNTMwNDIwMi5wbmc=/original/nt8avs.png" alt="Witch and bats Screen 1" width="400">
-            </div>
-            <div class="iframe-container">
-                <iframe width="1280" height="720" src="https://www.youtube.com/embed/5r30qQlEQmg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </div>
-            <div class="description-container">
-                <p>2D actions mobile game focused on polished gameplay loops and structured design patterns.</p>
-                <h4>Key Technical Contributions:</h4>
-                <ul>
-                    <li>Designed and implemented a modular <b>Finite State Machine (FSM)</b> to drive boss AI behaviors and combat phases.</li>
-                    <li>Programmed the core gameplay loop.</li>
-                    <li>Developed and fully integrated the responsive UI/UX system, including a dynamic unlockable art gallery.</li>
-                    <li>Implemented multi-language support leveraging the official <b>Unity Localization</b> package.</li>
-                </ul>
-            </div>
-        </article>
-
-        <!-- Content Creator Collaboration -->
-        <article class="project-card" data-tags="architecture">
-            <div class="title-container">
-                <span class="project-badge badge-architecture">Architecture</span>
-                <h3>Content Creator Collaboration (2025)</h3>
-                <p class="project-meta">Content Creator Collaboration (NahuelEscu)</p>
-                <img src="images/youtube.png" alt="Collaboration Overview" height="300">
-                <p>Channel link: <a href="https://youtube.com/@NahuelEscu" target="_blank">View Channel</a></p>            
-            </div> 
-            <div class="description-container">
-                <p>Collaborated with a game development content creator to design and engineer playable Unity prototypes inspired by iconic games mechanics and popular media franchises. The main goal was to translate complex systems into understandable code for educational video breakdowns.</p>
-                
-                <h5 class="sub-project-title">The Last of Us Part II Mechanics Prototype</h5>
-                <ul>
-                    <li>Developed a modular <b>Finite State Machine (FSM)</b> to handle basic enemy stealth states (patrolling and alerting).</li>
-                    <li>Implemented a context-aware <b>Heartbeat system</b> tied to player exertion and stealth status.</li>
-                    <li>Coded the signature <b>Listen Mode</b> using raycasting and custom rendering layers for wall-penetrating enemy outlines.</li>
-                    <li>Managed repository sync and versioning using <b>Unity Version Control</b>.</li>
-                </ul>                    
-                <p class="repo-links">Links: <a href="https://github.com/NahuelEscujuri/TLOU" target="_blank">GitHub Repository</a> | <a href="https://www.youtube.com/playlist?list=PLJeL7mv2DeBbo5oxiYWyz4USjElygHHF1" target="_blank">YouTube Breakdown Playlist</a></p>
-                
-                <h5 class="sub-project-title">Chainsaw Man hack and slash prototype</h5>
-                <div class="image-container sub-images">
-                    <img src="images/CM1.png" alt="Chainsaw Man 1" width="200">
-                    <img src="images/CM3.png" alt="Chainsaw Man 2" width="200">
-                    <img src="images/CM2.png" alt="Chainsaw Man 3" width="200">
-                    <img src="images/CM4.png" alt="Chainsaw Man 4" width="200">
+            <!-- 1. Gacha Marbles -->
+            <article class="project-card" data-tags="architecture commercial">
+                <div class="title-container">
+                    <span class="project-badge badge-featured">Award Selection</span>
+                    <span class="project-badge badge-commercial">Commercial Vertical Slice</span>
+                    <span class="project-badge badge-architecture">Architecture</span>
+                    <span class="project-badge badge-role">Game Designer &amp; Lead Programmer</span>
+                    <h3>Gacha Marbles</h3>
+                    <p class="project-meta">Dino Squire | MPVP 2025 (ADVA) Mentorship Selection</p>
+                    <img src="images/marbles1.gif" alt="Gacha Marbles title" width="400">
+                    <p>Itch.io link: <a href="https://dinosquire.itch.io/gacha-marbles" target="_blank">View on Itch.io</a></p>
                 </div>
-                <ul>
-                    <li>Used a lightweight <b>Service Locator</b> and initialization bootstrapper to keep system dependencies clean.</li>
-                    <li>Integrated simple <b>Object Pooling</b> for particle effects and enemies to keep the prototype optimized.</li>
-                    <li>Programmed a multi-phase Boss AI using spatial behaviors and physics-based projectile throwing.</li>
-                    <li>Designed a decoupled UI communication layer utilizing <b>ScriptableObject-based Event Channels</b> to serve as an easy-to-understand reference for video viewers.</li>
-                </ul>
-                <p class="repo-links">Links: <a href="https://github.com/OuroPrax/Chainsaw_man" target="_blank">GitHub Repository</a> | <a href="https://ouroprax.itch.io/chainsaw-man" target="_blank">Play on Itch.io</a></p>
-            </div>
-        </article>
+                <div class="image-container">
+                    <img src="images/gachamarbles1.png" alt="Gacha Marbles 1" width="400">
+                    <img src="images/gachamarbles2.png" alt="Gacha Marbles 2" width="400">
+                    <img src="images/marbles3.gif" alt="Gacha Marbles 3" width="400">
+                    <img src="images/marbles4.gif" alt="Gacha Marbles 4" width="400">
+                </div>
+                <div class="description-container">
+                    <p>2D battle and collection vertical slice built with modular systems so new abilities and content could be added without rewriting core logic.</p>
+                    <h4>Key Technical Contributions:</h4>
+                    <ul>
+                        <li><strong>Team &amp; Codebase:</strong> Led a team of 3 programmers, setting up project structure, coding conventions, and shared standards so features could be developed in parallel.</li>
+                        <li>Built the battle event resolution flow and central game state handling.</li>
+                        <li>Set up a data-driven ability system using <b>ScriptableObjects</b> and <b>SerializeReference</b> to configure marble behaviors cleanly.</li>
+                        <li>Integrated a <b>Dual Grid Tile System</b> to speed up 2D level and environment building.</li>
+                        <li>Implemented a <b>Tooltip System</b> with hover keyword detection, save/load data persistence, responsive UI, and multi-language support via <b>Unity Localization</b>.</li>
+                        <li>Added hit/transition feedback using <b>DOTween</b> and <b>Feel</b>.</li>
+                    </ul>
+                </div>
+            </article>
 
-        <!-- Shadow over innsmouth -->
-        <article class="project-card" data-tags="">
-            <div class="title-container">
-                <h3>The shadow over innsmouth</h3>
-                <p class="project-meta">Studio Sabi (2024)</p>
-                <img src="images/innsmotuh-title.png" alt="Gacha Marbles title" width="400">
-                <p>Links: <a href="https://studio-sabi.itch.io/the-shadow-over-innsmouth" target="_blank">Itch.io</a></p>
-            </div>
-            <div class="image-container">
-                <img src="images/terrorgame1.png" alt="The shadow over innsmouth" width="400">
-                <img src="images/terrorgame2.png" alt="The shadow over innsmouth" width="400">
-                <img src="images/terrorgame3.png" alt="The shadow over innsmouth" width="400">
-            </div>
-            <div class="description-container">
-                <p>Stealth-based horror game inspired by H.P. Lovecraft. I programmed game flow, AI state machine, stealth mechanics, and sanity effects.</p>
-                <h4>Key Technical Contributions:</h4>
-                <ul>
-                    <li>Programmed the custom <b>AI State Machine and perception system</b> to handle enemy patrolling, vision/hearing cones, and alert states.</li>
-                    <li>Developed a <b>Sanity & Stamina management system</b> that links player stress levels directly to post-processing effects, audio cues, and environmental feedback.</li>
-                    <li>Implemented an <b>interactive Notes & Reading System</b> allowing players to collect, inspect, and read lore documents with custom UI overlays.</li>
-                    <li>Engineered modular <b>horror minigame mechanics</b> (such as interactive lockpicking/puzles).</li>
-                </ul>
-            </div>
-        </article>
-       
+            <!-- 2. Arcane Ascent -->
+            <article class="project-card" data-tags="commercial architecture">
+                <div class="title-container">
+                    <span class="project-badge badge-commercial">Commercial MVP</span>
+                    <span class="project-badge badge-architecture">Architecture</span>
+                    <span class="project-badge badge-role">Sole Programmer</span>
+                    <h3>Arcane Ascent Roguelike Deckbuilder</h3>
+                    <p class="project-meta">Word Games (Contractor, 2024) | C# Unity</p>
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205630/header_spanish.jpg?t=1726622432" alt="Arcane Ascent Header" height="300">
+                    <p>Steam link: <a href="https://store.steampowered.com/app/3205630/Arcane_Ascent" target="_blank">View on Steam</a></p>
+                </div>
+                <div class="image-container">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205630/extras/eventos-2__1_.gif?t=1726622432" alt="Gameplay GIF 1" width="400">
+                    <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3205630/extras/aTAQUES_1___1_.gif?t=1726622432" alt="Gameplay GIF 2" width="400">
+                </div>
+                <div class="video-container">
+                    <video controls>
+                        <source src="https://video.akamai.steamstatic.com/store_trailers/257053082/movie480_vp9.webm?t=1726622427" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="description-container">
+                    <p>Sole Unity programmer on a commercial deck-building MVP inspired by <i>Slay the Spire</i>.</p>
+                    <h4>Key Technical Contributions:</h4>
+                    <ul>
+                        <li>Built a <b>ScriptableObject</b>-driven card, relic, and turn-based status effect setup.</li>
+                        <li>Implemented gameplay logic for 90+ cards, relics, and status interactions.</li>
+                        <li>Programmed tower progression, merchant and event rooms, and enemy encounter selection.</li>
+                        <li>Kept UI/UX separate from combat state and added multi-language support with <b>Unity Localization</b>.</li>
+                    </ul>
+                </div>
+            </article>
 
+            <!-- 3. Turn-Based Tactical RPG Prototype -->
+            <article class="project-card" data-tags="architecture">
+                <div class="title-container">
+                    <span class="project-badge badge-architecture">Architecture</span>
+                    <span class="project-badge badge-role">Sole Programmer</span>
+                    <h3>Turn-Based Tactical RPG Prototype</h3>
+                    <p class="project-meta">Dino Squire (2024)</p>
+                </div>
+                <div class="image-container">
+                    <img src="images/rpg1.png" alt="Tactical RPG 1" width="400">
+                    <img src="images/rpg2.png" alt="Tactical RPG 2" width="400">
+                    <img src="images/rpg3.png" alt="Tactical RPG 3" width="400">
+                </div>
+                <div class="description-container">
+                    <p>2D turn-based tactical roguelike prototype focused on turn resolution, grid rules, and RPG progression.</p>
+                    <h4>Key Technical Contributions:</h4>
+                    <ul>
+                        <li>Implemented the turn-based combat loop, event resolution flow, and central game state control.</li>
+                        <li>Used <b>ScriptableObjects</b> and <b>SerializeReference</b> to define characters, weapons, abilities, and status effects.</li>
+                        <li>Built active, reactive, and passive abilities with custom AoE shapes and <b>Line of Sight (LoS)</b> checks.</li>
+                        <li>Coded grid pathfinding with partial movement paths, movement costs, and obstacle checks.</li>
+                        <li>Created a node-based event map inspired by <i>Slay the Spire</i>, plus leveling, weapon restrictions, and class/job rank progression.</li>
+                    </ul>
+                </div>
+            </article>
 
-        <!-- Cars battle game -->
-        <article class="project-card" data-tags="local-multiplayer">
-            <div class="title-container">
-                <span class="project-badge badge-local-multiplayer">Local Multiplayer</span>
-                <h3>Cars Battle Game</h3>
-                <p class="project-meta">Studio Prototype (2024)</p>
-            </div>
-            <div class="image-container">
-                <img src="images/car.jpg" alt="Cars battle game 1" width="400">
-                <img src="images/car2.jpg" alt="Cars battle game 2" width="400">
-            </div>
-            <div class="description-container">
-                <p>A fast-paced vehicular combat game featuring split-screen multiplayer, interactive arenas, and dynamic weapon mechanics.</p>
-                <h4>Key Technical Contributions:</h4>
-                <ul>
-                    <li>Implemented multiplayer local integration utilizing the new <b>Unity Input System</b> configured for <b>split-screen</b> gameplay.</li>
-                    <li>Configured dynamic multi-camera tracking per player leveraging <b>Cinemachine</b> virtual camera structures.</li>
-                    <li>Programmed modular gameplay logic for vehicle-specific weapons, offensive powers, and unique special abilities.</li>
-                    <li>Implemented environment control structures and interactive arena events (jump platforms, explosive hazards).</li>
-                </ul>
-            </div>
-        </article>
+            <!-- 4. The Mushroom Legacy -->
+            <article class="project-card" data-tags="architecture">
+                <div class="title-container">
+                    <span class="project-badge badge-architecture">Architecture</span>
+                    <span class="project-badge badge-role">Sole Unity Programmer</span>
+                    <h3>The Mushroom Legacy</h3>
+                    <p class="project-meta">Collaborative Project (2025–2026)</p>
+                    <p>Itch.io link: <a href="https://aysunza.itch.io/the-mushroom-legacy" target="_blank">View on Itch.io</a></p>
+                </div>
+                <div class="image-container">
+                    <img src="images/mush.png" alt="Mushroom Legacy 1" width="400">
+                    <img src="images/mush-1.gif" alt="Mushroom Legacy Mechanics 1" width="400">
+                    <img src="images/mush-2.gif" alt="Mushroom Legacy Mechanics 2" width="400">
+                </div>
+                <div class="description-container">
+                    <p>Collaborative 2D action/exploration project where I was the sole Unity programmer through March 2026, expanding an initial movement base into connected gameplay systems.</p>
+                    <h4>Key Technical Contributions:</h4>
+                    <ul>
+                        <li><b>Dungeon Generation:</b> Built a room-based generator mixing procedural and templated layouts, with safe-zone checks and fall/abyss handling.</li>
+                        <li><b>Dual-Grid Liquids:</b> Implemented fluid flow across a dual grid with wall/abyss interactions, entity detection, and particle feedback.</li>
+                        <li><b>Player, Inventory &amp; Props:</b> Coded stamina-based movement, object carrying/aiming/throwing, status effects, modular inventory/equipment, interactive props (chests, hazards), and destructible body/corpse handling.</li>
+                        <li><b>Enemy AI &amp; Polish:</b> Built FSM enemy AI (including slimes that split on death, absorb items, and avoid liquids) and added juice with <b>DOTween</b> and <b>Feel</b>.</li>
+                    </ul>
+                </div>
+            </article>
 
-        <!-- Turf Wars Rabbits -->
-        <article class="project-card" data-tags="local-multiplayer">
-            <div class="title-container">
-                <span class="project-badge badge-local-multiplayer">Local Multiplayer</span>
-                <h3>Turf Wars Rabbits</h3>
-                <p class="project-meta">White Beach Studio (2025)</p>
-                <img src="images/TurfWarsRabbitsLogo.png" alt="Logo" height="300">
-            </div>
-            <div class="image-container">
-                <img src="images/TWRFondo.png" alt="BG" style="max-height:200px; width:auto;">
-                <img src="images/TWRBunnys.png" alt="Ch" style="max-height:200px; width:auto;">
-            </div>
-            <div class="description-container">
-                <p>Multiplayer party game for 2–4 players. Focused on high-fidelity user feedback integration and gameplay features.</p>
-                <h4>Key Technical Contributions:</h4>
-                <ul>
-                    <li>Implemented extensible power-up logic decoupled from character states.</li>
-                    <li>Integrated Feel (MoreMountains) engine for micro-feedbacks, hitstops, and screenshakes to maximize game juice.</li>
-                    <li>Implemented scalable, responsive UI screen structures.</li>
-                </ul>
-            </div>
-        </article>
+            <!-- 5. Space Pearls -->
+            <article class="project-card" data-tags="local-multiplayer architecture">
+                <div class="title-container">
+                    <span class="project-badge badge-local-multiplayer">Local Multiplayer</span>
+                    <span class="project-badge badge-role">Game Designer &amp; Sole Programmer</span>
+                    <h3>Space Pearls</h3>
+                    <p class="project-meta">Dino Squire (2024)</p>
+                    <img src="images/SpacePearls.png" alt="Space Pearls Main" height="300">
+                    <p>Itch.io link: <a href="https://dinosquire.itch.io/space-pearls" target="_blank">View on Itch.io</a></p>
+                </div>
+                <div class="image-container">
+                    <img src="images/space1.png" alt="Space Pearls Gameplay 1" width="400">
+                    <img src="images/space2.png" alt="Space Pearls Gameplay 2" width="400">
+                </div>
+                <div class="description-container">
+                    <p>2D top-down competitive local multiplayer game built with reactive state and modular arena rules.</p>
+                    <h4>Key Technical Contributions:</h4>
+                    <ul>
+                        <li>Structured game flow and state updates with <b>UniRx</b> to keep mechanics and UI synced.</li>
+                        <li>Set up the <b>Unity New Input System</b> for 4-player local play with dynamic keyboard and gamepad mapping.</li>
+                        <li>Configured powers, arena hazards, and round events via <b>ScriptableObjects</b>, and used <b>2D NavMesh</b> for enemy movement.</li>
+                    </ul>
+                </div>
+            </article>
 
-            <!-- 13. Pirate pearls (Legacy Base) -->
-        <article class="project-card" data-tags="local-multiplayer">
-            <div class="title-container">
-                <span class="project-badge badge-local-multiplayer">Local Multiplayer</span>
-                <span class="project-badge badge-role">Personal Project</span>
-                <h3>Pirate Pearls</h3>
-                <p class="project-meta">C# Unity</p>
-                <img src="https://img.itch.zone/aW1nLzEzMDg3NDkwLmpwZWc=/315x250%23c/Pzz3AG.jpeg" alt="Pirate Pearls Cover" height="300">
-                <p>Links: <a href="https://reyndev.itch.io/pirate-pearls" target="_blank">Itch.io</a> | <a href="https://github.com/ReyNicolas/PearlsPirates" target="_blank">GitHub Repo</a></p>                  
-            </div>
-            <div class="image-container">
-                <img src="https://img.itch.zone/aW1nLzE0MTY1ODU0LnBuZw==/original/molq0o.png" alt="Gameplay" width="400">
-                <img src="https://img.itch.zone/aW1hZ2UvMjIwODg4OS8xNDE2NjA0NC5wbmc=/250x600/ADJNFr.png" alt="Gameplay" width="400">
-                <img src="https://img.itch.zone/aW1nLzEzODk3MTE5LmdpZg==/original/kz4X8A.gif" alt="Gameplay GIF" width="400">
-            </div>
-            <div class="description-container">
-                <p>Small 2D topdown competitive up to 4 players</i>.</p>
-                <h4>Feature keys:</h4>
-                <ul>
-                    <li>Programmed <b>arcade-style combat mechanics</b>, including power-up pickups, projectile management, and fast-paced hit-stun feedback loops.</li>
-                    <li>Developed dynamic <b>arena hazard triggers and respawn systems</b> to maintain a balanced, continuous multiplayer loop.</li>
-                    <li>Engineered a lightweight state manager utilizing <b>UniRx</b> for decoupled score tracking and round flow transitions.</li>
-                    <li>Configured <b>local multi-device input handling</b> via the Unity New Input System for seamless 4-player shared-screen sessions.</li>
-                </ul>
-            </div>
-        </article>
+            <!-- 6. Witch and bats -->
+            <article class="project-card" data-tags="commercial">
+                <div class="title-container">
+                    <span class="project-badge badge-commercial">Mobile &amp; PC Release</span>
+                    <h3>Witch and bats</h3>
+                    <p class="project-meta">Dino Squire (2024)</p>
+                    <img src="https://img.itch.zone/aW1nLzE1MzA0MjM0LmpwZWc=/original/lQ09QH.jpeg" alt="Witch and bats Art" height="300">
+                    <p>Links: <a href="https://dinosquire.itch.io/witch-and-bats" target="_blank">Itch.io</a> | <a href="https://play.google.com/store/apps/details?id=com.DinoDigital.Witchandbats" target="_blank">Google Play</a></p>
+                </div>
+                <div class="image-container">
+                    <img src="https://img.itch.zone/aW1hZ2UvMjU3MTIzMS8xNTMzODU3Mi5naWY=/original/ZoLy16.gif" alt="Gameplay GIF" width="400">
+                    <img src="https://img.itch.zone/aW1hZ2UvMjU3MTIzMS8xNTMwNDIwMi5wbmc=/original/nt8avs.png" alt="Witch and bats Screen 1" width="400">
+                </div>
+                <div class="iframe-container">
+                    <iframe width="1280" height="720" src="https://www.youtube.com/embed/5r30qQlEQmg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="description-container">
+                    <p>2D action game released on mobile and PC with phase-based boss AI and localization.</p>
+                    <h4>Key Technical Contributions:</h4>
+                    <ul>
+                        <li>Built a <b>Finite State Machine (FSM)</b> for boss phases and combat behavior.</li>
+                        <li>Implemented core gameplay, responsive UI with an unlockable art gallery, and localization via <b>Unity Localization</b>.</li>
+                    </ul>
+                </div>
+            </article>
 
-          <!-- 14. Until death -->
-        <article class="project-card" data-tags="">
-            <div class="title-container">
-                <span class="project-badge badge-role">Personal Project</span>
-                <h3>Until death</h3>                
-                <img src="https://img.itch.zone/aW1nLzEzNjY2NTM3LmpwZw==/315x250%23c/NMiW8B.jpg" alt="Until death" height="300">
-                <p>Links: <a href="https://reyndev.itch.io/until-death" target="_blank">Itch.io</a> | <a href="https://github.com/ReyNicolas/Beat-em-up" target="_blank">Github Repository</a></p>        
-            </div>
-            <div class="image-container">
-                  <img src="https://img.itch.zone/aW1hZ2UvMjI4MzgzNS8xMzY2NjYwNy5wbmc=/original/MtJVcH.png" alt="Until death" width="400">
-                <img src="https://img.itch.zone/aW1hZ2UvMjI4MzgzNS8xMzY2NjYwOC5wbmc=/original/RAoPPD.png" alt="Until death" width="400">
-            </div>
-            <div class="description-container">
-                <p>Small 2D topdown survivor game.</p>
-                <h4>Feature keys:</h4>
-                <ul>
-                    <li>Developed the entire game framework, including asynchronous game loops, wave timers, and event-driven data streams leveraging <b>UniRx (Reactive Extensions for Unity)</b>.</li>
-                    <li>Architected a <b>data-driven system</b> using <b>ScriptableObjects</b> to independently manage enemy wave configurations, spawn rules, and player statistics.</li>
-                    <li>Programmed the core combat mechanics, enemy spawning pipeline, top-down player locomotion, and real-time UI updates via <b>reactive property bindings</b>.</li>
-                </ul>
-            </div>
-        </article>
+            <!-- 7. Topic Twister -->
+            <article class="project-card" data-tags="architecture">
+                <div class="title-container">
+                    <span class="project-badge badge-architecture">Clean Architecture</span>
+                    <span class="project-badge badge-role">Course Project</span>
+                    <h3>Topic Twister</h3>
+                    <p class="project-meta">Quark Academy Capstone | Full-Stack Integration (2023)</p>
+                    <p class="repo-links">Repositories:
+                        <a href="https://github.com/ReyNicolas/TopicTwisterUnityProject" target="_blank">Unity Client</a> |
+                        <a href="https://github.com/ReyNicolas/TopicTwisterMainAPI" target="_blank">Main .NET API</a> |
+                        <a href="https://github.com/ReyNicolas/TopicTwisterKotlinKtor" target="_blank">Kotlin API</a>
+                    </p>
+                </div>
+                <div class="image-container">
+                    <img src="images/topic.png" alt="Topic Twister 1" width="400">
+                    <img src="images/topic1.png" alt="Topic Twister 2" width="400">
+                    <img src="images/topic2.png" alt="Topic Twister 3" width="400">
+                </div>
+                <div class="description-container">
+                    <p>Trivia client connected to backend services, built with Clean Architecture, microservices, and TDD.</p>
+                    <h4>Methodologies &amp; Tools Stack:</h4>
+                    <ul>
+                        <li><b>Practices:</b> Clean Architecture, microservices integration, TDD, and pair programming.</li>
+                        <li><b>Stack:</b> Kotlin/Ktor, .NET API, Firebase Firestore, JUnit, and Mockito.</li>
+                    </ul>
+                </div>
+            </article>
 
-       
+            <!-- 8. Content Creator Collaboration -->
+            <article class="project-card" data-tags="architecture">
+                <div class="title-container">
+                    <span class="project-badge badge-architecture">Prototypes &amp; Breakdowns</span>
+                    <h3>Content Creator Collaboration</h3>
+                    <p class="project-meta">With NahuelEscu (2025)</p>
+                    <img src="images/youtube.png" alt="Collaboration Overview" height="300">
+                    <p>Channel link: <a href="https://youtube.com/@NahuelEscu" target="_blank">View Channel</a></p>
+                </div>
+                <div class="description-container">
+                    <p>Playable Unity prototypes inspired by recognizable mechanics, written to be clear and easy to follow in video breakdowns.</p>
 
-        <!-- 11. Don´t lose your Sanity -->
-        <article class="project-card" data-tags="network-multiplayer">
-            <div class="title-container">
-                <span class="project-badge badge-network-multiplayer">Network Multiplayer</span>
-                <h3>Don´t lose your Sanity</h3>
-                <p class="project-meta">Flai Studios (2024)</p>
-            </div>
-            <div class="description-container">
-                <p>A multiplayer party game inspired by social deduction mechanics. Players take on unique characters with special abilities: some must complete missions across the map, while others secretly act as impostors, trying to eliminate the rest without being discovered. The project was cancelled in its early stages.</p>
-                <h4>Key Technical Contributions:</h4>
-                <ul>
-                    <li>Integrated core gameplay mechanics with <b>Photon Unity Networking (PUN)</b>, ensuring synchronized multiplayer interactions and state replication across clients.</li>
-                    <li>Designed and programmed unique character abilities.</li>
-                    <li>Developed a simple <b>Inventory &amp; Item Flow System</b> for managing items that players could collect, hold, use, or swap in active hand states over the network.</li>
-                    <li>Collaborated on technical documentation, system design, and early architecture prototyping before project cancellation.</li>
-                </ul>
-            </div>
-        </article>
+                    <h5 class="sub-project-title">The Last of Us Part II Mechanics Prototype</h5>
+                    <ul>
+                        <li>Coded an enemy stealth <b>FSM</b> (patrol and alert), a <b>Heartbeat</b> system tied to movement/exertion, and <b>Listen Mode</b> outlines using raycasts and rendering layers.</li>
+                        <li>Managed project syncing and versions with <b>Unity Version Control</b>.</li>
+                    </ul>
+                    <p class="repo-links">Links: <a href="https://github.com/NahuelEscujuri/TLOU" target="_blank">GitHub Repository</a> | <a href="https://www.youtube.com/playlist?list=PLJeL7mv2DeBbo5oxiYWyz4USjElygHHF1" target="_blank">YouTube Breakdown Playlist</a></p>
 
-        <!-- 12. Overcooked like game / Skill Architecture -->
-        <article class="project-card" data-tags="local-multiplayer">
-            <div class="title-container">
-                <span class="project-badge badge-local-multiplayer">Local Multiplayer</span>
-                <h3>Overcooked like game</h3>
-                <p class="project-meta">Condor Entertainment (2024)</p>
-            </div>
-            <div class="description-container">
-                <p>A multiplayer party game inspired by Overcooked, where each character would have unique skills and stats. The project was cancelled in its early stages.</p>
-                <h4>Key Technical Contributions:</h4>
-                <ul>
-                    <li>Designed the initial data and technical architecture for character skills and player stats.</li>
-                    <li>Collaborated on early technical prototyping, systems documentation, and design specifications.</li>
-                </ul>
-            </div>
-        </article>
+                    <h5 class="sub-project-title">Chainsaw Man Hack &amp; Slash Prototype</h5>
+                    <div class="image-container sub-images">
+                        <img src="images/CM1.png" alt="Chainsaw Man 1" width="200">
+                        <img src="images/CM3.png" alt="Chainsaw Man 2" width="200">
+                        <img src="images/CM2.png" alt="Chainsaw Man 3" width="200">
+                        <img src="images/CM4.png" alt="Chainsaw Man 4" width="200">
+                    </div>
+                    <ul>
+                        <li>Used a simple bootstrapper/service setup, <b>Object Pooling</b> for enemies and VFX, multi-phase boss attacks with physics projectiles, and <b>ScriptableObject</b> event channels for UI updates.</li>
+                    </ul>
+                    <p class="repo-links">Links: <a href="https://github.com/OuroPrax/Chainsaw_man" target="_blank">GitHub Repository</a> | <a href="https://ouroprax.itch.io/chainsaw-man" target="_blank">Play on Itch.io</a></p>
+                </div>
+            </article>
 
-    
+            <!-- 9. The Shadow Over Innsmouth -->
+            <article class="project-card" data-tags="architecture">
+                <div class="title-container">
+                    <span class="project-badge badge-architecture">Gameplay &amp; AI</span>
+                    <h3>The Shadow Over Innsmouth</h3>
+                    <p class="project-meta">Studio Sabi (2024)</p>
+                    <img src="images/innsmotuh-title.png" alt="The Shadow Over Innsmouth title" width="400">
+                    <p>Links: <a href="https://studio-sabi.itch.io/the-shadow-over-innsmouth" target="_blank">Itch.io</a></p>
+                </div>
+                <div class="image-container">
+                    <img src="images/terrorgame1.png" alt="The Shadow Over Innsmouth 1" width="400">
+                    <img src="images/terrorgame2.png" alt="The Shadow Over Innsmouth 2" width="400">
+                    <img src="images/terrorgame3.png" alt="The Shadow Over Innsmouth 3" width="400">
+                </div>
+                <div class="description-container">
+                    <p>Stealth horror game focused on enemy detection, tension states, and exploration.</p>
+                    <h4>Key Technical Contributions:</h4>
+                    <ul>
+                        <li>Built an <b>AI State Machine</b> and perception checks (patrol, vision/hearing cones, alert).</li>
+                        <li>Programmed sanity and stamina connected to post-processing, audio cues, and environment feedback, plus readable lore notes and small puzzle mechanics.</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- SECONDARY SECTION: SMALL PROTOTYPES & EARLY CANCELLED CONCEPTS -->
+        <section id="secondary-projects" class="secondary-section">
+            <div class="secondary-header">
+                <h3>Early Prototypes &amp; Cancelled Concepts</h3>
+                <button type="button" id="toggle-secondary-btn" class="secondary-toggle-btn" aria-expanded="false">
+                    Show Early / Cancelled (6)
+                </button>
+            </div>
+
+            <div id="secondary-list" class="secondary-projects is-collapsed">
+
+                <!-- 10. Pirate Pearls -->
+                <article class="project-card" data-tags="local-multiplayer">
+                    <div class="title-container">
+                        <span class="project-badge badge-local-multiplayer">Local Multiplayer</span>
+                        <span class="project-badge badge-role">Personal Prototype</span>
+                        <h3>Pirate Pearls</h3>
+                        <p class="project-meta">C# Unity</p>
+                        <img src="https://img.itch.zone/aW1nLzEzMDg3NDkwLmpwZWc=/315x250%23c/Pzz3AG.jpeg" alt="Pirate Pearls Cover" height="300">
+                        <p>Links: <a href="https://reyndev.itch.io/pirate-pearls" target="_blank">Itch.io</a> | <a href="https://github.com/ReyNicolas/PearlsPirates" target="_blank">GitHub Repo</a></p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://img.itch.zone/aW1nLzE0MTY1ODU0LnBuZw==/original/molq0o.png" alt="Gameplay" width="400">
+                        <img src="https://img.itch.zone/aW1hZ2UvMjIwODg4OS8xNDE2NjA0NC5wbmc=/250x600/ADJNFr.png" alt="Gameplay" width="400">
+                        <img src="https://img.itch.zone/aW1nLzEzODk3MTE5LmdpZg==/original/kz4X8A.gif" alt="Gameplay GIF" width="400">
+                    </div>
+                    <div class="description-container">
+                        <p>Small 2D top-down 4-player local prototype built to test reactive state and multi-controller input.</p>
+                        <h4>Key Technical Contributions:</h4>
+                        <ul>
+                            <li>Used <b>UniRx</b> for score and round state, <b>Unity New Input System</b> for local controllers, and arena hazard/respawn triggers.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- 11. Until Death -->
+                <article class="project-card" data-tags="architecture">
+                    <div class="title-container">
+                        <span class="project-badge badge-role">Personal Prototype</span>
+                        <h3>Until Death</h3>
+                        <img src="https://img.itch.zone/aW1nLzEzNjY2NTM3LmpwZw==/315x250%23c/NMiW8B.jpg" alt="Until death" height="300">
+                        <p>Links: <a href="https://reyndev.itch.io/until-death" target="_blank">Itch.io</a> | <a href="https://github.com/ReyNicolas/Beat-em-up" target="_blank">GitHub Repository</a></p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://img.itch.zone/aW1hZ2UvMjI4MzgzNS8xMzY2NjYwNy5wbmc=/original/MtJVcH.png" alt="Until death" width="400">
+                        <img src="https://img.itch.zone/aW1hZ2UvMjI4MzgzNS8xMzY2NjYwOC5wbmc=/original/RAoPPD.png" alt="Until death" width="400">
+                    </div>
+                    <div class="description-container">
+                        <p>Small 2D top-down wave prototype testing data-driven waves and reactive UI updates.</p>
+                        <h4>Key Technical Contributions:</h4>
+                        <ul>
+                            <li>Set up wave and stat data with <b>ScriptableObjects</b> and reactive state streams using <b>UniRx</b>.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- 12. Turf Wars Rabbits (Early Cancelled Prototype) -->
+                <article class="project-card" data-tags="local-multiplayer">
+                    <div class="title-container">
+                        <span class="project-badge badge-local-multiplayer">Local Multiplayer</span>
+                        <span class="project-badge badge-role">Early Prototype (Cancelled)</span>
+                        <h3>Turf Wars Rabbits</h3>
+                        <p class="project-meta">White Beach Studio (2025)</p>
+                        <img src="images/TurfWarsRabbitsLogo.png" alt="Logo" height="300">
+                    </div>
+                    <div class="image-container">
+                        <img src="images/TWRFondo.png" alt="BG" style="max-height:200px; width:auto;">
+                        <img src="images/TWRBunnys.png" alt="Ch" style="max-height:200px; width:auto;">
+                    </div>
+                    <div class="description-container">
+                        <p>2–4 player party prototype cancelled in early development.</p>
+                        <h4>Key Technical Contributions:</h4>
+                        <ul>
+                            <li>Built early power-up logic, <b>Feel</b> micro-feedbacks, and initial multiplayer UI screens before cancellation.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- 13. Cars Battle Game (Early Cancelled Prototype) -->
+                <article class="project-card" data-tags="local-multiplayer">
+                    <div class="title-container">
+                        <span class="project-badge badge-local-multiplayer">Local Multiplayer</span>
+                        <span class="project-badge badge-role">Early Prototype (Cancelled)</span>
+                        <h3>Cars Battle Game</h3>
+                        <p class="project-meta">Studio Prototype (2024)</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="images/car.jpg" alt="Cars battle game 1" width="400">
+                        <img src="images/car2.jpg" alt="Cars battle game 2" width="400">
+                    </div>
+                    <div class="description-container">
+                        <p>Split-screen car combat prototype cancelled in early development.</p>
+                        <h4>Key Technical Contributions:</h4>
+                        <ul>
+                            <li>Set up split-screen input with the <b>Unity New Input System</b>, per-player <b>Cinemachine</b> cameras, and basic vehicle/arena mechanics before cancellation.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- 14. Don't Lose Your Sanity (Early Cancelled Prototype) -->
+                <article class="project-card" data-tags="network-multiplayer">
+                    <div class="title-container">
+                        <span class="project-badge badge-network-multiplayer">Network Multiplayer</span>
+                        <span class="project-badge badge-role">Early Prototype (Cancelled)</span>
+                        <h3>Don't Lose Your Sanity</h3>
+                        <p class="project-meta">Flai Studios (2024)</p>
+                    </div>
+                    <div class="description-container">
+                        <p>Social-deduction multiplayer prototype cancelled in early development.</p>
+                        <h4>Key Technical Contributions:</h4>
+                        <ul>
+                            <li>Prototyped networked interactions and item holding/swapping with <b>Photon Unity Networking (PUN)</b> along with early design/technical notes.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- 15. Overcooked-Style Party Prototype (Early Cancelled Prototype) -->
+                <article class="project-card" data-tags="local-multiplayer">
+                    <div class="title-container">
+                        <span class="project-badge badge-local-multiplayer">Local Multiplayer</span>
+                        <span class="project-badge badge-role">Early Prototype (Cancelled)</span>
+                        <h3>Co-op Party Prototype</h3>
+                        <p class="project-meta">Condor Entertainment (2024)</p>
+                    </div>
+                    <div class="description-container">
+                        <p>Co-op party prototype cancelled in early planning/prototyping.</p>
+                        <h4>Key Technical Contributions:</h4>
+                        <ul>
+                            <li>Drafted initial character skill/stat data structures and early system notes.</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </section>
 
     </main>
 
-    <!-- EL SCRIPT DE FILTRADO DINÁMICO -->
+    <!-- DYNAMIC FILTER & COLLAPSIBLE SECTION SCRIPT -->
     <script>
         document.addEventListener("DOMContentLoaded", () => {
             const filterButtons = document.querySelectorAll(".filter-btn");
             const projectCards = document.querySelectorAll(".project-card");
+            const toggleSecondaryBtn = document.getElementById("toggle-secondary-btn");
+            const secondaryList = document.getElementById("secondary-list");
+
+            function setSecondaryOpen(isOpen) {
+                if (!secondaryList || !toggleSecondaryBtn) return;
+                secondaryList.classList.toggle("is-collapsed", !isOpen);
+                toggleSecondaryBtn.setAttribute("aria-expanded", String(isOpen));
+                toggleSecondaryBtn.textContent = isOpen
+                    ? "Hide Early / Cancelled (6)"
+                    : "Show Early / Cancelled (6)";
+            }
+
+            if (toggleSecondaryBtn) {
+                toggleSecondaryBtn.addEventListener("click", () => {
+                    const isCurrentlyOpen = toggleSecondaryBtn.getAttribute("aria-expanded") === "true";
+                    setSecondaryOpen(!isCurrentlyOpen);
+                });
+            }
 
             filterButtons.forEach(button => {
                 button.addEventListener("click", () => {
-                    // Remover clase activa de todos los botones y añadirla al seleccionado
                     filterButtons.forEach(btn => btn.classList.remove("active"));
                     button.classList.add("active");
 
                     const filterValue = button.getAttribute("data-filter");
 
+                    if (filterValue !== "all" && secondaryList) {
+                        const hasMatchInSecondary = Array.from(secondaryList.querySelectorAll(".project-card")).some(card => {
+                            const tags = (card.getAttribute("data-tags") || "").split(" ");
+                            return tags.includes(filterValue);
+                        });
+                        if (hasMatchInSecondary) {
+                            setSecondaryOpen(true);
+                        }
+                    } else if (filterValue === "all") {
+                        setSecondaryOpen(false);
+                    }
+
                     projectCards.forEach(card => {
-                        const tags = card.getAttribute("data-tags").split(" ");
-                        
+                        const tags = (card.getAttribute("data-tags") || "").split(" ");
+
                         if (filterValue === "all" || tags.includes(filterValue)) {
                             card.classList.remove("hidden-card");
-                            card.style.display = "block"; // Asegura visibilidad estructural
+                            card.style.display = "block";
                         } else {
                             card.classList.add("hidden-card");
-                            // Pequeño timeout para permitir que la animación CSS termine antes de sacar el elemento del layout
                             setTimeout(() => {
-                                if(card.classList.contains("hidden-card")) {
+                                if (card.classList.contains("hidden-card")) {
                                     card.style.display = "none";
                                 }
                             }, 300);
                         }
-                    }); // <-- Faltaba cerrar esta llave y paréntesis del projectCards.forEach
+                    });
                 });
             });
         });
@@ -508,4 +548,5 @@
     <script src="scripts.js"></script>
 
 </body>
+
 </html>
